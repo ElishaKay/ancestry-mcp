@@ -21,6 +21,10 @@ Built on top of the [Model Context Protocol Python SDK](https://modelcontextprot
 
 Python server implementing Model Context Protocol (MCP) for interactibility with `.ged` files *(GEDCOM files, commonly seen on Ancestry.com)*
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/reeeeemo-ancestry-mcp).
+
 ## Features
     
 - Read and parse .ged files
